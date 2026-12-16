@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Kontakt | SalMax</title>
+  <meta name="description" content="Gespräch mit SalMax anfragen. Aystetter Weg 3, 86497 Horgau.">
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=5">
+</head>
+<body data-page="kontakt">
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <div id="site-header"></div>
+  <main id="inhalt">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Kontakt</p>
+        <h1>Lassen Sie uns Ihr Team rechnen.</h1>
+        <p class="lead">Im Gespräch sehen Sie, welches Modell zu Gehalt, Kasse und Ziel passt und welche Gebühr dabei wirklich anfällt. Dieser Entwurf verschickt das Formular noch nicht selbst. Er öffnet eine E-Mail an info@salmax.de.</p>
+      </div>
+    </header>
+    <section class="section">
+      <div class="wrap grid-2">
+        <form id="lead-form" class="panel">
+          <div class="form-grid">
+            <label class="field"><span>Name</span><input name="name" type="text" autocomplete="name" required></label>
+            <label class="field"><span>Unternehmen</span><input name="company" type="text" autocomplete="organization" required></label>
+            <label class="field"><span>Rolle</span>
+              <select name="role">
+                <option>Geschäftsführung</option>
+                <option>Personal</option>
+                <option>Lohnabrechnung</option>
+                <option>Steuerberatung</option>
+                <option>Mitarbeitende</option>
+              </select>
+            </label>
+            <label class="field"><span>Mitarbeitende</span><input name="employees" type="number" min="1" value="20" required></label>
+            <label class="field"><span>E-Mail</span><input name="email" type="email" autocomplete="email" required></label>
+            <label class="field"><span>Telefon</span><input name="phone" type="tel" autocomplete="tel"></label>
+            <label class="field wide"><span>Worum geht es?</span>
+              <select name="interest">
+                <option>Optimierung mit Musterrechnung</option>
+                <option>Sachbezugskarte</option>
+                <option>Digitale Essenszuschüsse</option>
+                <option>Papier-Essensmarken</option>
+                <option>Vorsorge im Modell</option>
+                <option>Steuerberatung</option>
+              </select>
+            </label>
+            <label class="field wide"><span>Nachricht</span><textarea name="message" placeholder="Zum Beispiel: 40 Personen, Mischung aus Steuerklasse 1 und 3, heute Papier-Essensmarken."></textarea></label>
+          </div>
+          <p class="error" role="alert"></p>
+          <button class="btn btn-primary" type="submit">E-Mail vorbereiten</button>
+        </form>
+        <div id="form-success" class="success" hidden>
+          <h2>E-Mail ist fertig.</h2>
+          <p>In diesem Entwurf liegt noch kein Formularserver dahinter. Öffnen Sie die Mail und senden Sie sie an SalMax.</p>
+          <p><a class="btn btn-primary" href="mailto:info@salmax.de">E-Mail jetzt öffnen</a></p>
+        </div>
+        <aside class="panel">
+          <h2>Direkt.</h2>
+          <p><a href="tel:+4982120979627">+49 821 20 97 96 27</a><br>
+          <a href="mailto:info@salmax.de">info@salmax.de</a></p>
+          <p>SalMax GmbH<br>Aystetter Weg 3<br>86497 Horgau</p>
+          <p class="muted">Montag bis Freitag erreichbar. Die Sachbezugskarte hat zusätzlich den Weg über Cards with Benefits, Auerstraße 18, 86156 Augsburg, info@cardswb.de.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

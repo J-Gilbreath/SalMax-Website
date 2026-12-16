@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 86">
+  <rect x="1.5" y="1.5" width="277" height="83" rx="10" fill="#fff" stroke="#d5d8de" stroke-width="1.5"/>
+  <rect x="18" y="16" width="48" height="48" rx="8" fill="#F3C15A"/>
+  <path fill="#2A2118" d="M28 56 V36 l14-10 14 10 v20z"/>
+  <rect x="38" y="44" width="8" height="12" fill="#F3C15A"/>
+  <rect x="31" y="40" width="4" height="4" fill="#F3C15A"/>
+  <rect x="49" y="40" width="4" height="4" fill="#F3C15A"/>
+  <rect x="26" y="56" width="32" height="4" fill="#C23B2E"/>
+  <text x="80" y="38" fill="#1a2330" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">SalMax GmbH</text>
+  <text x="80" y="56" fill="#5c6b7a" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="0.8">HRB 32447 · AUGSBURG</text>
+</svg>

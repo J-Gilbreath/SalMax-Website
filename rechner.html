@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Rechner | SalMax</title>
+  <meta name="description" content="Teamrechner zur geprüften Musterrechnung. Essen +49,78 €, All-In +85,08 €, Null-Euro-Rente 120 € bAV. Ab 1 Mitarbeiter.">
+  <link rel="icon" href="assets/mark.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=5">
+</head>
+<body data-page="rechner">
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <div id="site-header"></div>
+  <main id="inhalt">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Rechner</p>
+        <h1>Was ein Team aus dieser Musterrechnung gewinnt.</h1>
+        <p class="lead">Der Rechner vervielfacht die Musterperson, ab 1 Mitarbeiter. Er schätzt keine Steuerklasse und erfindet kein Nettogehalt. Sobald Alter, Gehalt oder Krankenkasse abweichen, gehört die Zahl ins Gespräch.</p>
+      </div>
+    </header>
+    <section class="section">
+      <div class="wrap calc-layout">
+        <form id="rechner" class="panel">
+          <label class="field">
+            <span>Mitarbeitende: <output id="count-label">20</output></span>
+            <input id="count" type="range" min="1" max="200" value="20">
+          </label>
+          <fieldset class="choice-grid" style="border: 0; padding: 0; margin: 0">
+            <legend class="field"><span>Modell</span></legend>
+            <label class="choice"><input type="radio" name="scenario" value="allin" checked> All-In Umwandlung, +85,08 € Kaufkraft</label>
+            <label class="choice"><input type="radio" name="scenario" value="essen"> Essen, +49,78 € Kaufkraft</label>
+            <label class="choice"><input type="radio" name="scenario" value="rente"> Vorsorge, +120 € bAV bei gleicher Kaufkraft</label>
+            <label class="choice"><input type="radio" name="scenario" value="status"> Status quo, 2.221,26 € zum Vergleich</label>
+          </fieldset>
+        </form>
+        <div id="rechner-out" class="panel" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/data.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/rechner.js"></script>
+</body>
+</html>
