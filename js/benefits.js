@@ -392,33 +392,128 @@
     },
     homeoffice: {
       icon: I.home,
-      teaser: "Bildschirm, Stuhl, Werkzeug. Als Sache, die bleibt, nicht als Barausgleich für das Arbeitszimmer.",
-      paragraphs: [
-        "Ausstattung für den Arbeitsplatz zu Hause wirkt, wenn sie dem Arbeiten dient und nicht als verstecktes Gehalt ausgezahlt wird. Ob das Gerät dem Betrieb gehört und nur überlassen wird, oder ob ein Zuschuss fließt, ändert die Steuer.",
-        "SalMax legt mit Ihnen fest, welcher Weg zu Ihrem Bestand passt, und schreibt auf, was bei Rückgabe und Austritt passiert.",
+      eyebrow: "Arbeit & Zuhause",
+      pageTitle: "Home-Office-Ausstattung – ergonomisch arbeiten, steuerbegünstigt ausstatten.",
+      lead: "Von Schreibtisch und Bürostuhl bis zu Monitor und Laptop: So statten Sie mobile Arbeitsplätze rechtssicher, steuerfrei oder pauschal versteuert aus.",
+      teaser: "Von Schreibtisch und Bürostuhl bis zu Monitor und Laptop: So statten Sie mobile Arbeitsplätze rechtssicher, steuerfrei oder pauschal versteuert aus.",
+      sections: [
+        {
+          h3: "Zwei steuerlich attraktive Wege für den Arbeitsplatz zu Hause",
+          paragraphs: [
+            "Ein gut ausgestatteter Arbeitsplatz im Homeoffice steigert die Zufriedenheit und schont die Gesundheit Ihrer Mitarbeitenden. Steuerlich stehen Ihnen dabei zwei saubere Wege offen: Entweder überlassen Sie betriebliche Arbeitsmittel – etwa einen ergonomischen Bürostuhl, Schreibtisch, Monitor oder ein Headset – im Eigentum Ihres Unternehmens vollständig steuer- und sozialversicherungsfrei. Bei betrieblichen IT- und Telekommunikationsgeräten (z. B. Laptop oder Tablet) ist nach § 3 Nr. 45 EStG sogar die private Mitnutzung komplett steuerfrei.",
+          ],
+        },
+        {
+          h3: "Alternative: Übereignung von IT-Technik mit 25 % Pauschalsteuer",
+          paragraphs: [
+            "Möchten Sie Ihren Mitarbeitenden Datenverarbeitungsgeräte wie Laptop, PC, Tablet oder passendes Zubehör direkt schenken oder stark verbilligt überlassen, greift § 40 Abs. 2 Satz 1 Nr. 5 EStG: Bei einer Übereignung zusätzlich zum ohnehin geschuldeten Arbeitslohn übernehmen Sie pauschal 25 % Lohnsteuer (zzgl. Solidaritätszuschlag und ggf. Kirchensteuer) – Sozialabgaben fallen nicht an. Das Gerät geht direkt ins Eigentum des Mitarbeitenden über.",
+          ],
+        },
+        {
+          h3: "Klare Vereinbarungen verhindern Streit bei Austritt",
+          paragraphs: [
+            "Entscheidend für jede Lohnsteuerprüfung ist die klare Trennung: Bleibt das Mobiliar im Firmeneigentum, gehört eine kurze Überlassungs- und Rückgaberegelung in die Personalakte; bei einer Übereignung oder einem Zuschuss müssen die Belege sauber dokumentiert sein. SalMax wählt gemeinsam mit Ihnen das passende Modell, erstellt die fertige Vereinbarung auf Knopfdruck und sorgt für eine saubere Abgrenzung zur privaten Homeoffice-Pauschale in der Einkommensteuererklärung.",
+          ],
+        },
       ],
-      bullets: ["Sache statt Bargeld", "Inventar oder Zuschuss, nicht beides für denselben Stuhl", "Rückgabe ist Teil der Vereinbarung"],
-      caution: "Die Homeoffice-Pauschale in der Steuererklärung der Person ist etwas anderes. Die ersetzen wir nicht.",
+      bullets: [
+        "<strong>Steuerfreie Überlassung:</strong> Betriebliches Mobiliar und Arbeitsmittel ohne Lohnsteuer und Sozialabgaben bereitstellen.",
+        "<strong>IT-Technik direkt übereignen:</strong> Laptops, Tablets und Zubehör pauschal mit 25 % versteuern und 100 % sozialversicherungsfrei übergeben.",
+        "<strong>Rechtssichere Dokumentation:</strong> Klare Überlassungs- und Rückgabevereinbarungen bei Ausscheiden direkt von SalMax.",
+      ],
+      callout:
+        "<strong>Gut zu wissen:</strong> Die Ausstattung des Homeoffice über den Arbeitgeber läuft völlig unabhängig von der privaten Homeoffice-Pauschale in der Steuererklärung – und tastet Ihre monatliche 50-€-Sachbezugskarte nicht an.",
+      glance: [
+        ["Variante 1 (Überlassung)", "100 % steuer- & SV-frei (Firmeneigentum; IT inkl. Privatnutzung nach § 3 Nr. 45 EStG)"],
+        ["Variante 2 (IT-Übereignung)", "25 % Pauschalsteuer, 100 % SV-frei (§ 40 Abs. 2 Nr. 5 EStG, zusätzlich zum Lohn)"],
+        ["Typische Ausstattung", "Schreibtisch, Bürostuhl, Monitor, Laptop, Tablet, Zubehör"],
+        ["SalMax-Service", "Modellwahl, Überlassungs- & Rückgabevereinbarung auf Knopfdruck"],
+      ],
+      glanceLink: ["musterrechnung.html", "Passendes Modell besprechen →"],
     },
     kita: {
       icon: I.child,
-      teaser: "Zuschuss zur Betreuung nicht schulpflichtiger Kinder. Im gesetzlichen Rahmen einer der klarsten Bausteine.",
-      paragraphs: [
-        "Kita, Krippe und vergleichbare Betreuung lassen sich bezuschussen, ohne den Betrag in Steuer und Sozialversicherung zu schicken, wenn die gesetzlichen Voraussetzungen stehen. Der Klassiker: nicht schulpflichtige Kinder, Zahlung an die Einrichtung oder Erstattung gegen Nachweis, zusätzlich zum geschuldeten Lohn.",
-        "Für Eltern ist das oft mehr wert als eine kleine Bruttoerhöhung, weil der Betrag die Rechnung senkt, die jeden Monat kommt.",
+      eyebrow: "Familie, Gesundheit & Erholung",
+      pageTitle: "Kita-Zuschuss – Kinderbetreuung 100 % steuerfrei und ohne Obergrenze fördern.",
+      lead: "Einer der wirkungsvollsten Benefits für Eltern im Team: Betreuungskosten für nicht schulpflichtige Kinder komplett abgabenfrei übernehmen.",
+      teaser: "Einer der wirkungsvollsten Benefits für Eltern im Team: Betreuungskosten für nicht schulpflichtige Kinder komplett abgabenfrei übernehmen.",
+      sections: [
+        {
+          h3: "Spürbare Entlastung für Familien – ohne gesetzliches Limit",
+          paragraphs: [
+            "Die monatlichen Gebühren für Krippe, Kindergarten, Kita oder Tagesmutter gehören für junge Familien zu den größten Fixkosten. Nach § 3 Nr. 33 EStG können Sie sich als Arbeitgeber an diesen Betreuungskosten für nicht schulpflichtige Kinder beteiligen – zu 100 % steuer- und sozialversicherungsfrei und ohne feste gesetzliche Obergrenze. Erstattungsfähig sind die tatsächlichen Kosten für Unterbringung, Betreuung und Verpflegung in der Einrichtung. Bei Ihren Mitarbeitenden kommt jeder einzelne Euro netto an, statt durch Steuern und Sozialabgaben halbiert zu werden.",
+          ],
+        },
+        {
+          h3: "Starkes Argument für Mitarbeiterbindung und Elternzeit-Rückkehrer",
+          paragraphs: [
+            "Für Eltern ist ein Kita-Zuschuss oft deutlich attraktiver als eine reguläre Brutto-Gehaltserhöhung – und für Ihr Unternehmen spürbar günstiger in den Lohnnebenkosten. Ob Sie einen festen Betrag pro Kind bezuschussen oder die vollen Kita-Gebühren übernehmen, legen Sie individuell fest. Gerade bei der Rückkehr aus der Elternzeit schafft dieser Baustein eine echte Win-win-Situation.",
+          ],
+        },
+        {
+          h3: "Prüfungssichere Abwicklung mit minimalem Aufwand",
+          paragraphs: [
+            "Voraussetzung für die Steuerfreiheit ist, dass der Zuschuss zusätzlich zum ohnehin geschuldeten Arbeitslohn gezahlt wird und die tatsächlichen Betreuungskosten per Nachweis der Einrichtung (z. B. Gebührenbescheid oder Rechnung) im Lohnkonto hinterlegt sind. SalMax erstellt die passende Zusatzvereinbarung, prüft die Nachweise und liefert Ihrer Lohnbuchhaltung die fertigen Buchungswerte – damit der Zuschuss auch bei der nächsten Prüfung absolut sicher steht.",
+          ],
+        },
       ],
-      bullets: ["Nachweis der Einrichtung", "Nicht für den Nachhilfeunterricht eines Schulkinds", "Höhe legen Sie pro Kind fest"],
-      caution: "Bar auf die Hand ohne Beleg ist kein Kita-Zuschuss. Der Weg muss zum Nachweis passen.",
+      bullets: [
+        "<strong>100 % steuer- & SV-frei ohne Deckel:</strong> Bis zur vollen Höhe der nachgewiesenen Betreuungskosten abgabenfrei (§ 3 Nr. 33 EStG).",
+        "<strong>Flexibel pro Kind gestaltbar:</strong> Gilt für Krippe, Kita, Kindergarten und anerkannte Tagesmütter bis zur Einschulung.",
+        "<strong>Voll kombinierbar:</strong> Lässt sich uneingeschränkt neben der 50-€-Sachbezugskarte und Essensgutscheinen einsetzen.",
+      ],
+      callout:
+        "<strong>Wichtig für die Praxis:</strong> Der steuerfreie Kita-Zuschuss endet mit der Einschulung des Kindes. Wir behalten den Einschulungstermin im Blick, damit die Zahlung rechtzeitig angepasst oder auf einen anderen Baustein umgestellt werden kann.",
+      glance: [
+        ["Steuer & Abgaben", "100 % steuer- & SV-frei (§ 3 Nr. 33 EStG)"],
+        ["Höchstbetrag", "Keine gesetzliche Obergrenze (max. tatsächliche Kosten)"],
+        ["Voraussetzung", "Nicht schulpflichtige Kinder + Nachweis der Einrichtung"],
+        ["Einsatzmodell", "Zusätzlich zum ohnehin geschuldeten Arbeitslohn"],
+        ["50-€-Sachbezug", "Bleibt komplett separat & zusätzlich nutzbar"],
+      ],
+      glanceLink: ["musterrechnung.html", "Für unser Team berechnen lassen →"],
     },
     erholung: {
       icon: I.sun,
-      teaser: "156 € für die Person, 104 € für den Ehepartner, 52 € je Kind. Pauschalsteuer beim Arbeitgeber.",
-      paragraphs: [
-        "Die Erholungsbeihilfe nach § 40 Abs. 2 Nr. 3 EStG ist ein Jahresbaustein. In der Musterrechnung sind das 156 € im Jahr für die Person selbst, also 13 € im Monat. Für den Ehepartner kommen 104 € dazu, für jedes Kind 52 €.",
-        "Sie wird pauschal versteuert. In der Musterrechnung ist sie der kleinste der drei Bausteine und trotzdem der, den Familien spüren, wenn der Urlaub teuer wird.",
+      eyebrow: "Familie, Gesundheit & Erholung",
+      pageTitle: "Erholungsbeihilfe – bis zu 364 € und mehr netto für den Jahresurlaub.",
+      lead: "Ein beliebtes Urlaubs-Extra mit 25 % Pauschalsteuer und 0 % Sozialabgaben – flexibel zusätzlich zum Gehalt, statt Urlaubsgeld oder per Gehaltsumwandlung.",
+      teaser: "Ein beliebtes Urlaubs-Extra mit 25 % Pauschalsteuer und 0 % Sozialabgaben – flexibel zusätzlich zum Gehalt, statt Urlaubsgeld oder per Gehaltsumwandlung.",
+      sections: [
+        {
+          h3: "Attraktive Jahresbeträge für Singles und Familien",
+          paragraphs: [
+            "Mit der Erholungsbeihilfe nach § 40 Abs. 2 Satz 1 Nr. 3 EStG geben Sie Ihren Mitarbeitenden einmal im Jahr einen spürbaren Zuschuss zur Urlaubskasse. Der Arbeitgeber versteuert den Betrag pauschal mit 25 % (zzgl. Solidaritätszuschlag und ggf. Kirchensteuer) und spart sich sämtliche Sozialversicherungsbeiträge. Pro Kalenderjahr gelten folgende steuerbegünstigte Freigrenzen: 156,00 € für den Mitarbeitenden selbst, 104,00 € für den Ehe- oder eingetragenen Lebenspartner sowie 52,00 € für jedes Kind. Für eine vierköpfige Familie kommen so beispielsweise 364,00 € netto zusammen – ganz ohne Hotel- oder Reisebelege.",
+          ],
+        },
+        {
+          h3: "Kein Zusätzlichkeitsgebot – ideal auch für Umwandlung oder Urlaubsgeld",
+          paragraphs: [
+            "Ein großer Vorteil in der Praxis: Für die Erholungsbeihilfe gilt kein gesetzliches Zusätzlichkeitsgebot. Sie lässt sich deshalb sowohl als zusätzliches Extra, als steueroptimierter Ersatz für freiwilliges Urlaubsgeld als auch im Rahmen einer kostenneutralen Gehaltsumwandlung einsetzen – wie in unserem All-In-Musterprofil (rechnerisch 13,00 € pro Monat bei 156,00 € im Jahr). Die Auszahlung ist unkompliziert als Überweisung über die Lohnabrechnung oder als Aufladung auf die SalMax-Sachbezugskarte möglich.",
+          ],
+        },
+        {
+          h3: "Freigrenze und Urlaubszusammenhang sauber im Griff",
+          paragraphs: [
+            "Zwei Regeln sind entscheidend, damit die Pauschalierung bei jeder Prüfung hält: Zum einen handelt es sich um eine strenge Freigrenze (schon ein Cent zu viel macht den gesamten Betrag voll steuer- und beitragspflichtig). Zum anderen muss die Auszahlung in zeitlichem Zusammenhang mit einem zusammenhängenden Erholungsurlaub stehen – in der Praxis innerhalb von drei Monaten vor oder nach mindestens fünf Urlaubstagen. SalMax bereitet die passenden Vereinbarungen vor und übergibt die exakten Beträge sauber an Ihre Lohnbuchhaltung.",
+          ],
+        },
       ],
-      bullets: ["Einmal im Jahr, nicht zwölf versteckte Monatszahlungen", "Zweck ist Erholung, nicht der Wocheneinkauf", "Pauschalsteuer beim Arbeitgeber"],
-      caution: "Wird die Beihilfe in bar ohne den Erholungszweck gezahlt, trägt die Begünstigung nicht. Der Weg über die Karte oder einen Nachweis hält das auseinander.",
+      bullets: [
+        "<strong>Familienfreundlich gestaffelt:</strong> 156 € pro Mitarbeitendem, +104 € für Ehepartner, +52 € je Kind – ganz ohne Belegpflicht.",
+        "<strong>Höchste Einsatzfreiheit:</strong> Zusätzlich zum Lohn, anstelle von freiwilligem Urlaubsgeld oder als Gehaltsumwandlung nutzbar.",
+        "<strong>Flexibel auszahlbar:</strong> Direkt über die Gehaltsabrechnung als Geldleistung oder bequem auf die Sachbezugskarte.",
+      ],
+      callout:
+        "<strong>Praxis-Tipp:</strong> Achten Sie auf die zeitliche Nähe zum Jahresurlaub und dokumentieren Sie kurz den Urlaubszeitraum. Mit unseren fertigen Vorlagen und Erinnerungen erfüllen Sie diese Anforderung mit einem Handgriff.",
+      glance: [
+        ["Höchstbeträge / Jahr", "156 € AN · +104 € Ehepartner · +52 € pro Kind (Freigrenze)"],
+        ["Steuer & Abgaben", "25 % Pauschalsteuer (§ 40 Abs. 2 Nr. 3 EStG), 100 % SV-frei"],
+        ["Einsatzmodell", "Zusätzlich zum Lohn, statt Urlaubsgeld oder per Umwandlung"],
+        ["Auszahlungsweg", "Bar über Lohnabrechnung oder auf die Sachbezugskarte"],
+        ["Voraussetzung", "Zeitlicher Zusammenhang mit Urlaub (ca. 3 Monate)"],
+      ],
+      glanceLink: ["musterrechnung.html", "Für unser Team berechnen lassen →"],
     },
     fitness: {
       icon: I.heart,
@@ -432,13 +527,45 @@
     },
     gesundheit: {
       icon: I.heart,
-      teaser: "Prävention, die als solche anerkannt ist. Ein eigener Jahresrahmen, nicht der Obstkorb.",
-      paragraphs: [
-        "Maßnahmen, die Krankheit vorbeugen und die Voraussetzungen der Gesundheitsförderung erfüllen, können außerhalb des 50-€-Sachbezugs laufen. Der übliche Jahresrahmen dafür liegt bei 600 €, sofern Kurs und Träger passen.",
-        "SalMax prüft mit Ihnen, ob ein Angebot in diesen Rahmen fällt oder nur ein netter Gutschein ist. Der Unterschied entscheidet, ob der 50-€-Topf frei bleibt.",
+      eyebrow: "Familie, Gesundheit & Erholung",
+      pageTitle: "Betriebliche Gesundheitsförderung – bis zu 600 € im Jahr steuerfrei investieren.",
+      lead: "Stärken Sie Gesundheit und Leistungsfähigkeit Ihres Teams mit zertifizierten Präventionskursen – 100 % steuer- und sozialversicherungsfrei neben der 50-€-Sachbezugskarte.",
+      teaser: "Stärken Sie Gesundheit und Leistungsfähigkeit Ihres Teams mit zertifizierten Präventionskursen – 100 % steuer- und sozialversicherungsfrei neben der 50-€-Sachbezugskarte.",
+      sections: [
+        {
+          h3: "600 € Freibetrag pro Jahr – gezielt für echte Prävention",
+          paragraphs: [
+            "Gesunde, belastbare Mitarbeitende sind das Rückgrat jedes Betriebs. Nach § 3 Nr. 34 EStG können Sie als Arbeitgeber bis zu 600,00 € pro Mitarbeiter und Kalenderjahr komplett steuer- und sozialversicherungsfrei in anerkannte Maßnahmen zur Gesundheitsförderung und Prävention investieren. Dazu zählen zertifizierte Kurse in den Bereichen Bewegung und Rückengesundheit, Stressbewältigung, Entspannung, gesunde Ernährung oder Suchtprävention – sowohl vor Ort im Betrieb als auch bei externen Kursanbietern oder als zertifizierter Online-Kurs.",
+          ],
+        },
+        {
+          h3: "Klare Abgrenzung schützt Ihren 50-€-Sachbezug",
+          paragraphs: [
+            "Wichtig für eine reibungslose Lohnsteuerprüfung: Die 600-€-Steuerbefreiung gilt ausschließlich für Maßnahmen, die den Qualitätskriterien der gesetzlichen Krankenkassen (§§ 20, 20b SGB V) entsprechen und entsprechend zertifiziert sind. Eine klassische Fitnessstudio-Mitgliedschaft oder eine normale Wellness-Massage fällt nicht darunter – diese lassen sich jedoch häufig problemlos über die monatliche 50-€-Sachbezugskarte abbilden. SalMax prüft vorab gemeinsam mit Ihnen, welche Angebote den Zertifizierungs-Anforderungen genügen, damit beide Fördertöpfe sauber getrennt bleiben.",
+          ],
+        },
+        {
+          h3: "Echter Freibetrag zusätzlich zum Arbeitslohn",
+          paragraphs: [
+            "Anders als bei der 50-€-Freigrenze handelt es sich bei den 600,00 € um einen echten Freibetrag: Wird der Betrag überschritten, bleibt der Anteil bis 600,00 € dennoch steuerfrei. Voraussetzung ist, dass die Förderung zusätzlich zum ohnehin geschuldeten Arbeitslohn gewährt wird. Wir dokumentieren Teilnahmebescheinigungen und Zertifikate sauber für Ihre Lohnbuchhaltung.",
+          ],
+        },
       ],
-      bullets: ["Zertifizierung ist die Voraussetzung, nicht der gute Wille", "Jahresrahmen, nicht monatlich stapelbar in den Sachbezug", "Dokumentation für die Lohnabrechnung"],
-      caution: "Massage beim beliebigen Anbieter und ein anerkannter Präventionskurs sind nicht dasselbe. Wir schreiben auf, was gilt.",
+      bullets: [
+        "<strong>Bis zu 600,00 € pro Jahr steuer- & SV-frei:</strong> Echter Freibetrag nach § 3 Nr. 34 EStG für zertifizierte Prävention.",
+        "<strong>Vielfältige Themen:</strong> Rücken- und Bewegungskurse, Stressabbau, Ergonomie, Ernährungsberatung – auch digital nutzbar.",
+        "<strong>Saubere Trennung durch SalMax:</strong> Wir prüfen Zertifizierungen vorab, damit Ihre 50-€-Sachbezugskarte unberührt bleibt.",
+      ],
+      callout:
+        "<strong>Praxis-Hinweis:</strong> Suchen Ihre Mitarbeitenden eher einen Zuschuss fürs reguläre Fitnessstudio? Dann kombinieren Sie die zertifizierte Gesundheitsförderung einfach mit unserer 50-€-Sachbezugskarte – so decken Sie beide Wünsche rechtssicher ab.",
+      glance: [
+        ["Steuer & Abgaben", "100 % steuer- & SV-frei (§ 3 Nr. 34 EStG)"],
+        ["Höchstbetrag", "Bis zu 600,00 € pro Mitarbeiter und Kalenderjahr (Freibetrag)"],
+        ["Voraussetzung", "Zertifizierte Präventionsmaßnahme (§§ 20, 20b SGB V)"],
+        ["Einsatzmodell", "Zusätzlich zum ohnehin geschuldeten Arbeitslohn"],
+        ["50-€-Sachbezug", "Bleibt komplett separat & zusätzlich nutzbar"],
+      ],
+      glanceLink: ["musterrechnung.html", "Für unser Team berechnen lassen →"],
     },
     sachbezug: {
       icon: I.card,
@@ -452,54 +579,220 @@
     },
     karte: {
       icon: I.card,
-      teaser: "Bis 50 € im Monat, zusätzlich zum Lohn. ZAG-konform. Keine Gehaltsumwandlung.",
-      paragraphs: [
-        "Die 50-€-Sachbezugskarte bündelt den monatlichen Sachbezug nach § 8 Abs. 2 Satz 11 EStG. Es gilt das Zusätzlichkeitsgebot nach § 8 Abs. 4 EStG: der Betrag kommt zusätzlich zum geschuldeten Lohn, nicht aus einer Umwandlung. Ein Cent über 50 € macht den ganzen Monat steuer- und sozialversicherungspflichtig.",
-        "Die Karte ist ZAG-konform und wird wie eine Prepaid-Karte eingesetzt. Sie ist nicht der Essensgutschein. Essen läuft digital über MealScan oder als Papiercheck, mit eigener Lohnart.",
-        "Auf dieselbe Karte können weitere Sachbezüge, die zusätzlich zum Lohn gewährt werden: bis 60 € zum persönlichen Anlass und Sonderzahlungen im dafür vorgesehenen Rahmen. Die Internetpauschale läuft dagegen als eigener Baustein über die Lohnabrechnung – nicht über die Karte.",
+      eyebrow: "Anerkennung & Kaufkraft",
+      pageTitle: "50-€-Sachbezugskarte – 600 € netto im Jahr, maximal automatisiert.",
+      lead: "Unsere ZAG-konforme Prepaid-Mastercard über das E-Geld-Institut PayCenter: im individuellen Kartendesign, ohne Onboardingkosten, bis 25.000 € ansparbar, mit Apple Pay – und vollautomatisiert über die Lohnabrechnung aufladbar.",
+      teaser: "Unsere ZAG-konforme Prepaid-Mastercard über das E-Geld-Institut PayCenter: im individuellen Kartendesign, ohne Onboardingkosten, bis 25.000 € ansparbar, mit Apple Pay – und vollautomatisiert über die Lohnabrechnung aufladbar.",
+      sections: [
+        {
+          h3: "Jeden Monat 50 € komplett steuer- und sozialversicherungsfrei",
+          paragraphs: [
+            "Mit der SalMax-Sachbezugskarte nach § 8 Abs. 2 Satz 11 EStG schenken Sie Ihren Mitarbeitenden jeden Monat bis zu 50,00 € echte Kaufkraft – 100 % steuer- und sozialversicherungsfrei, gewährt zusätzlich zum ohnehin geschuldeten Arbeitslohn (§ 8 Abs. 4 EStG). Die Karte basiert auf Mastercard® und wird über das regulierte deutsche E-Geld-Institut PayCenter bereitgestellt. Sie erfüllt sämtliche gesetzlichen Vorgaben des Zahlungsdiensteaufsichtsgesetzes (ZAG): keine Barauszahlung, kein Kreditrahmen (nicht überziehbar) und ein regionaler Einsatzbereich rund um das zweistellige Postleitzahlgebiet sowie die direkt angrenzenden PLZ-Bereiche – ideal zum Einkaufen, Tanken und für Freizeitaktivitäten.",
+          ],
+        },
+        {
+          h3: "Maximaler Komfort für Mitarbeitende: Ansparen, Apple Pay oder ganz ohne App",
+          paragraphs: [
+            "Ihre Mitarbeitenden müssen das Guthaben nicht bis zum Monatsende ausgeben: Auf dem Konto bei PayCenter lassen sich Beträge langfristig bis zu 25.000 € ansparen – perfekt auch für größere Wünsche. Über die optionale VIMpay App behalten Mitarbeitende Guthaben, Aufladungen und Umsätze in Echtzeit im Blick, können PIN und CVC jederzeit nachsehen und die Karte direkt für Apple Pay oder Google Pay hinterlegen. Wer keine App nutzen möchte, prüft seinen Kontostand einfach im gesicherten Web-Portal. Die Zustellung erfolgt wahlweise direkt an die Privatanschrift oder als Sammellieferung in Ihren Betrieb – der PIN-Brief geht aus Sicherheitsgründen immer separat direkt nach Hause.",
+          ],
+        },
+        {
+          h3: "Minimaler Aufwand für Ihren Betrieb: IBAN-Aufladung, Dauerauftrag, Portal & API",
+          paragraphs: [
+            "In der Verwaltung passt sich die SalMax-Sachbezugskarte exakt an Ihre bestehenden Prozesse an. Jede Karte verfügt über eine eigene Auflade-IBAN und kann dadurch direkt automatisiert über Ihre laufende Lohnabrechnung aufgeladen werden. Alternativ laden Sie die Karten per Dauerauftrag vom Firmenkonto oder bequem über einen Listen-Upload im Firmenportal auf. Auch für die Anlage neuer Karten bieten wir Ihnen maximale Flexibilität – vom Einzelantrag über Listen-Importe bis hin zur direkten API-Anbindung für größere Unternehmen. Auf Wunsch erhalten Sie die Karten zudem im individuellen Kartendesign Ihres Unternehmens – ganz ohne Onboardingkosten oder versteckte Einmalkosten, inklusive kompletter Dokumentation und unserer kontinuierlichen Hotline für alle Fragen.",
+          ],
+        },
+        {
+          h3: "Eine Karte für weitere Extras – sauber getrennt vom Essenszuschuss",
+          paragraphs: [
+            "Auf derselben Sachbezugskarte können Sie zusätzlich zur monatlichen 50-€-Freigrenze auch steuerfreie Geschenke zu persönlichen Anlässen (bis 60 €) sowie pauschal versteuerte Prämien nach § 37b EStG aufladen. Die Essensgutscheine (über MealScan oder Papierchecks) und die Internetpauschale bleiben davon sauber getrennt, damit die strenge 50-€-Freigrenze zu keinem Zeitpunkt gefährdet wird.",
+          ],
+        },
       ],
-      bullets: ["Zusätzlich zum Lohn, nicht aus dem Brutto getauscht", "50 € Freigrenze, nicht 50,01 €", "Getrennt von Essensgutscheinen"],
-      caution: "Essenszuschuss, Telefonkostenzuschuss und die 50-€-Sachbezugskarte haben getrennte Regeln. In einen Topf geschüttet, kippt oft genau diese Freigrenze.",
+      bullets: [
+        "<strong>100 % ZAG-konforme Mastercard® (PayCenter):</strong> Regional breit einsetzbar für Supermarkt, Tanken & Freizeit – mit Ansparfunktion bis 25.000 €.",
+        "<strong>Modern & alltagstauglich:</strong> Kontaktlos per Apple Pay und Google Pay über die VIMpay App oder ganz ohne App im Web-Portal nutzbar.",
+        "<strong>Vollautomatisierte Aufladung & Anlage:</strong> Per eigener IBAN direkt aus der Lohnabrechnung, per Dauerauftrag, Portal-Upload oder API.",
+        "<strong>Individuelles Kartendesign & 0 € Onboarding:</strong> Auf Wunsch in Ihrem Firmenlook – ab 4,00 € je aktivem Mitarbeiter und Monat, ohne einmalige Setup-Gebühren und ab 50 Mitarbeitenden zu individuellen Staffelpreisen.",
+      ],
+      callout:
+        "<strong>Wichtig zur 50-€-Grenze:</strong> Da es sich um eine Freigrenze handelt (50,01 € würden den gesamten Betrag steuer- und beitragspflichtig machen), achten wir bei der Einrichtung strikt darauf, dass sich keine weiteren Sachbezüge versehentlich mit den 50 € überschneiden.",
+      glance: [
+        ["Steuer & Abgaben", "Bis 50,00 € / Monat 100 % steuer- & SV-frei (§ 8 Abs. 2 S. 11 EStG)"],
+        ["Kartenbasis", "Prepaid-Mastercard® (PayCenter, ZAG-konform, 2-stelliges PLZ-Netz)"],
+        ["Mitarbeiter-Extras", "Ansparen bis 25.000 € · VIMpay App (Apple/Google Pay) oder Web-Portal"],
+        ["Aufladung & Anlage", "Eigene IBAN (direkt via Lohn), Dauerauftrag, Portal-Upload & API"],
+        ["Einsatzmodell", "Zusätzlich zum ohnehin geschuldeten Arbeitslohn (§ 8 Abs. 4 EStG)"],
+        ["Kartendesign & Start", "Individuelles Kartendesign möglich · 0 € Onboarding- & Einmalkosten"],
+      ],
+      glanceLink: ["preise.html", "Zu den Preisen & Konditionen →"],
     },
     anlass: {
       icon: I.gift,
-      teaser: "Bis 60 € zu Geburtstag, Hochzeit oder Geburt eines Kindes. Die Betriebsfeier hat einen anderen Topf.",
-      paragraphs: [
-        "Geschenke zu einem persönlichen Anlass können bis 60 € steuerfrei bleiben. Der Anlass gehört der Person, nicht dem Betrieb. Weihnachtsfeier, Sommerfest und das Geschenk an alle zum Jahresende folgen anderen Regeln und werden hier nicht mitgezählt.",
-        "Auf der Karte ist der Anlass ein eigener Ladeposten. So bleibt sichtbar, dass er nicht in die monatlichen 50 € rutscht.",
+      eyebrow: "Anerkennung & Wertschätzung",
+      pageTitle: "Geschenke zum persönlichen Anlass – bis 60 € steuerfrei, direkt auf die Karte.",
+      lead: "Würdigen Sie Geburtstage, Hochzeiten oder runde Dienstjubiläen mit bis zu 60 € brutto komplett abgabenfrei – zusätzlich zum monatlichen 50-€-Sachbezug.",
+      teaser: "Würdigen Sie Geburtstage, Hochzeiten oder runde Dienstjubiläen mit bis zu 60 € brutto komplett abgabenfrei – zusätzlich zum monatlichen 50-€-Sachbezug.",
+      sections: [
+        {
+          h3: "Persönliche Meilensteine wertschätzen – 100 % steuer- und SV-frei",
+          paragraphs: [
+            "Kleine Aufmerksamkeiten zu den wichtigen Momenten im Leben stärken die Verbundenheit im Team nachhaltig. Nach R 19.6 Abs. 1 LStR bleiben Sachzuwendungen bis zu 60,00 € (brutto inkl. MwSt.) pro besonderem persönlichen Ereignis vollständig steuer- und sozialversicherungsfrei. Zu den anerkannten persönlichen Anlässen zählen unter anderem jeder Geburtstag, die Hochzeit, die Geburt oder Adoption eines Kindes, eine bestandene Prüfung (z. B. Abschluss oder Meisterprüfung) sowie runde persönliche Dienstjubiläen (z. B. 10 oder 20 Jahre Betriebszugehörigkeit).",
+          ],
+        },
+        {
+          h3: "Besonders bequem: Direkt auf die bestehende Sachbezugskarte laden",
+          paragraphs: [
+            "Sie müssen für Geburtstage oder Jubiläen keine Geschenkgutscheine mehr im Einzelhandel besorgen oder verwalten: Bei SalMax laden Sie die 60,00 € einfach als separaten, klar gekennzeichneten Ladeposten direkt auf die bestehende SalMax-Sachbezugskarte des Mitarbeitenden. Der große Vorteil: Diese Aufladung zählt steuerlich nicht auf die monatliche 50-€-Sachbezugsgrenze mit – im Geburtstagsmonat kommen so bis zu 110,00 € komplett abgabenfrei auf der Karte an.",
+          ],
+        },
+        {
+          h3: "Persönlicher Anlass vs. allgemeine Feiertage",
+          paragraphs: [
+            "Entscheidend für die Steuerfreiheit ist, dass es sich um ein echtes persönliches Ereignis des einzelnen Mitarbeitenden handelt – und dass keine Barauszahlung erfolgt. Allgemeine Anlässe für die gesamte Belegschaft (wie Weihnachten, Ostern oder Betriebsfeiern) fallen nicht unter diese 60-€-Regel, lassen sich aber problemlos über andere steuerliche Bausteine (wie § 37b EStG oder den Freibetrag für Betriebsveranstaltungen) abbilden. SalMax unterstützt Sie bei der sauberen Dokumentation fürs Lohnkonto.",
+          ],
+        },
       ],
-      bullets: ["Persönlicher Anlass, dokumentiert", "60 € Freigrenze", "Getrennt vom monatlichen Sachbezug"],
-      caution: "Ein Gutschein an alle zum Firmenjubiläum ist kein persönlicher Anlass.",
+      bullets: [
+        "<strong>Bis zu 60,00 € je persönlichem Anlass:</strong> 100 % steuer- und sozialversicherungsfrei – auch mehrfach im Jahr bei verschiedenen Ereignissen.",
+        "<strong>Direkt auf die Sachbezugskarte ladbar:</strong> Kein Gutschein-Einkauf nötig, sofort für den Mitarbeitenden verfügbar.",
+        "<strong>Zusätzlich zu den monatlichen 50 €:</strong> Die reguläre 50-€-Freigrenze bleibt im selben Monat vollständig unberührt.",
+      ],
+      callout:
+        "<strong>Praxis-Hinweis:</strong> Da die 60,00 € eine Freigrenze inklusive Mehrwertsteuer sind, darf der Betrag nicht überschritten werden. Über eine punktgenaue 60,00-€-Aufladung auf die Sachbezugskarte schließen Sie Rundungs- oder Portofehler automatisch aus.",
+      glance: [
+        ["Steuer & Abgaben", "100 % steuer- & SV-frei bis 60,00 € brutto (R 19.6 Abs. 1 LStR)"],
+        ["Typische Anlässe", "Geburtstag, Hochzeit, Geburt eines Kindes, Prüfung, rundes Dienstjubiläum"],
+        ["Bereitstellung", "Bequem direkt auf die SalMax-Sachbezugskarte ladbar"],
+        ["50-€-Sachbezug", "Bleibt im selben Monat voll separat nutzbar (bis 110 € gesamt)"],
+        ["Wichtige Regel", "Sachzuwendung (keine Barauszahlung), Anlass dokumentieren"],
+      ],
+      glanceLink: ["musterrechnung.html", "Für unser Team einrichten lassen →"],
     },
     bonus: {
       icon: I.bonus,
-      teaser: "Sonderzahlung bis 10.000 €, von uns mit 30 % Pauschalsteuer dargestellt, statt als volles Brutto.",
-      paragraphs: [
-        "Wenn eine Prämie ohnehin gezahlt wird, kommt als Brutto oft nur ein Teil an. Als pauschal besteuerte Sachzuwendung kann mehr bei der Person bleiben, und die Lohnnebenkosten sehen anders aus. Auf der Karte liegt die Obergrenze bei 10.000 €, der von uns genannte Pauschalsatz bei 30 %.",
-        "Ob eine konkrete Prämie diesen Weg gehen darf, hängt an Anlass, Empfängerkreis und dem, was die Kanzlei schon gebucht hat. Das ist ein Fall für die Rechnung, nicht für einen Schalter auf der Website.",
+      eyebrow: "Anerkennung & Prämien",
+      pageTitle: "Bonus & Sonderzahlung nach § 37b EStG – mehr Netto statt hoher Brutto-Abzüge.",
+      lead: "Bis zu 10.000 € im Jahr als pauschal versteuerte Sachzuwendung auf die Karte – flexibel einmalig oder monatlich verteilt und oft schon bei geringeren Einkommen günstiger als eine Brutto-Erhöhung.",
+      teaser: "Bis zu 10.000 € im Jahr als pauschal versteuerte Sachzuwendung auf die Karte – flexibel einmalig oder monatlich verteilt und oft schon bei geringeren Einkommen günstiger als eine Brutto-Erhöhung.",
+      sections: [
+        {
+          h3: "Einmalprämie oder monatliche Zahlung direkt auf die Sachbezugskarte",
+          paragraphs: [
+            "Ob Leistungsprämie, Projektbonus, Weihnachtsgeld-Alternative oder laufende Anerkennung: Mit § 37b Abs. 2 EStG können Sie Ihren Mitarbeitenden zusätzlich zum ohnehin geschuldeten Arbeitslohn Sachzuwendungen bis zu einer Obergrenze von 10.000,00 € pro Person und Kalenderjahr gewähren – pauschal versteuert mit 30 % Einkommensteuer durch den Arbeitgeber (zzgl. Solidaritätszuschlag und ggf. pauschaler Kirchensteuer). Besonders praktisch: Der Bonus muss nicht als Einmalzahlung am Jahresende fließen, sondern lässt sich auch flexibel monatlich verteilt direkt auf die SalMax-Sachbezugskarte aufladen und dort bis zu 25.000 € ansparen.",
+          ],
+        },
+        {
+          h3: "Warum sich § 37b EStG oft schon bei geringeren Einkommen lohnt",
+          paragraphs: [
+            "Viele Unternehmen denken, eine 30-%-Pauschalsteuer rechne sich nur für Spitzenverdiener. Das ist ein verbreiteter Rechenfehler – denn der entscheidende Vorteil liegt in der Bemessungsgrundlage. Bei einer regulären Brutto-Gehaltserhöhung oder Barprämie müssen Sie einen deutlich höheren Bruttobetrag auszahlen, damit nach persönlicher Lohnsteuer und Sozialabgaben der gewünschte Nettobetrag beim Mitarbeitenden ankommt – die Steuer wird also auf das hohe Brutto berechnet. Bei § 37b EStG ist Bemessungsgrundlage für die Steuer hingegen immer nur der deutlich niedrigere Sachbezugswert (das eigentliche Guthaben auf der Karte), und die vom Betrieb übernommene Pauschalsteuer erhöht das Brutto nicht. Dadurch rechnet sich dieser Weg häufig bereits bei kleineren und mittleren Einkommen – auch als clevere Alternative zu einer klassischen Gehaltserhöhung.",
+          ],
+        },
+        {
+          h3: "Centgenau geprüft statt pauschal geraten",
+          paragraphs: [
+            "Weil bei § 37b Abs. 2 EStG gesetzliche Spielregeln wie das Zusätzlichkeitsgebot und die einheitliche Ausübung für alle begünstigten Mitarbeitenden innerhalb eines Wirtschaftsjahres gelten, prüfen wir vorab jeden Einzelfall. SalMax berechnet mit eigenen Gehaltsrechnern auf den Cent genau, ab welcher Höhe und für welche Mitarbeitenden sich die Sachzuwendung gegenüber einer klassischen Brutto-Zahlung lohnt, und liefert Ihrer Lohnbuchhaltung die fertige Dokumentation.",
+          ],
+        },
       ],
-      bullets: ["Obergrenze 10.000 € auf der Karte", "Pauschalsteuer beim Arbeitgeber", "Nicht jede Prämie ist eine Sachzuwendung"],
-      caution: "Eine Zusage „30 % auf alles“ geben wir nicht. Der Satz gilt für den Weg, den die Karte vorsieht, und wird vor der Auszahlung geprüft.",
+      bullets: [
+        "<strong>Bis zu 10.000,00 € pro Jahr:</strong> Einmalig als Bonus/Sonderzahlung oder flexibel monatlich verteilt auf die Sachbezugskarte ladbar.",
+        "<strong>Günstigere Bemessungsgrundlage:</strong> Besteuerung auf Basis des niedrigeren Sachbezugswerts statt eines hochgerechneten Bruttos – oft schon bei geringeren Einkommen lukrativ.",
+        "<strong>Prüfung & Rechner von SalMax:</strong> Centgenauer Vergleich gegen klassische Brutto-Erhöhungen plus rechtssichere Umsetzung mit Ihrer Kanzlei.",
+      ],
+      callout:
+        "<strong>Gut zu wissen:</strong> Da es sich um eine echte Sachzuwendung handelt, darf der Bonus nach § 37b EStG nicht in bar ausgezahlt werden. Über die Aufladung auf unsere ZAG-konforme SalMax-Sachbezugskarte setzen Sie diesen Baustein sauber und ohne Verwaltungsaufwand um.",
+      glance: [
+        ["Rechtsgrundlage", "§ 37b Abs. 2 EStG (30 % Pauschalsteuer zzgl. SolZ/KiSt)"],
+        ["Höchstbetrag", "Bis zu 10.000,00 € pro Mitarbeiter und Kalenderjahr"],
+        ["Auszahlungsrhythmus", "Einmalig als Sonderzahlung oder monatlich verteilt"],
+        ["Ausgabeweg", "Direkte Aufladung auf die SalMax-Sachbezugskarte"],
+        ["Besonderer Hebel", "Steuer nur auf den Sachbezugswert – oft auch bei geringeren Einkommen günstiger als Brutto"],
+      ],
+      glanceLink: ["musterrechnung.html", "Vorteil für unser Team berechnen →"],
     },
     fortbildung: {
       icon: I.book,
-      teaser: "Kurs, Prüfung, Fachbuch. Steuerlich ruhig, wenn der Betrieb ein eigenes Interesse daran hat.",
-      paragraphs: [
-        "Bildung, die der Arbeit dient, kann der Betrieb tragen, ohne sie als Gehalt zu versteuern. Entscheidend ist das eigenbetriebliche Interesse, nicht der Wunsch nach einem privaten Hobbykurs.",
-        "SalMax sortiert mit Ihnen, was Ausbildung ist und was in den 50-€-Sachbezug gehört. Ein Sprachkurs fürs Auslandsteam und ein Kochkurs am Wochenende sind nicht derselbe Beleg.",
+      eyebrow: "Anerkennung & Entwicklung",
+      pageTitle: "Fort- und Weiterbildung – Fachwissen 100 % steuerfrei fördern.",
+      lead: "Investieren Sie abgabenfrei in Seminare, Zertifikate, Sprachkurse oder berufliche Abschlüsse – ohne festen Höchstbetrag und ohne Belastung Ihres Sachbezugsbudgets.",
+      teaser: "Investieren Sie abgabenfrei in Seminare, Zertifikate, Sprachkurse oder berufliche Abschlüsse – ohne festen Höchstbetrag und ohne Belastung Ihres Sachbezugsbudgets.",
+      sections: [
+        {
+          h3: "Steuerfrei qualifizieren – für den aktuellen Job und die Zukunft",
+          paragraphs: [
+            "Wer in die Entwicklung seiner Mitarbeitenden investiert, sichert Fachkräfte und stärkt das eigene Unternehmen. Nach § 3 Nr. 19 EStG sowie den Regelungen zum überwiegend eigenbetrieblichen Interesse bleiben Kosten für betrieblich veranlasste Fort- und Weiterbildungen vollständig steuer- und sozialversicherungsfrei – ohne gesetzliche Betragsgrenze. Gefördert werden können nicht nur rein fachspezifische Seminare, Fachliteratur, Meister- oder Fachwirtausbildungen, sondern nach § 3 Nr. 19 EStG auch Maßnahmen, die die allgemeine Beschäftigungsfähigkeit stärken – etwa Sprachkurse oder moderne IT- und KI-Schulungen.",
+          ],
+        },
+        {
+          h3: "Rechnungsstellung und saubere Abgrenzung im Blick",
+          paragraphs: [
+            "Damit die Finanzverwaltung die Weiterbildung problemlos anerkennt, sollte der Bezug zur beruflichen Entwicklung kurz dokumentiert sein und die Rechnung idealerweise direkt auf das Unternehmen ausgestellt werden (oder bei Erstattung gegen Nachweis sauber im Lohnkonto abgelegt sein). Wichtig: Kosten, die der Arbeitgeber steuerfrei übernimmt oder erstattet, dürfen vom Mitarbeitenden nicht noch einmal als Werbungskosten in der privaten Steuererklärung angesetzt werden.",
+          ],
+        },
+        {
+          h3: "Klar getrennt von der 50-€-Sachbezugskarte",
+          paragraphs: [
+            "Echte Fort- und Weiterbildungen laufen über ihren eigenen steuerfreien Rahmen und belasten weder die 50-€-Sachbezugskarte noch andere Benefits. SalMax unterstützt Sie bei der klaren Einordnung, liefert passende Weiterbildungs- und ggf. Rückzahlungsvereinbarungen und stimmt die Buchung mit Ihrer Lohnbuchhaltung ab.",
+          ],
+        },
       ],
-      bullets: ["Rechnung auf den Betrieb oder Erstattung gegen Beleg", "Bezug zur Tätigkeit kurz begründet", "Nicht das Privatvergnügen mit Firmenlogo"],
-      caution: "Was die Person in der eigenen Steuererklärung als Werbungskosten ansetzt, darf nicht noch einmal als Zuschuss laufen.",
+      bullets: [
+        "<strong>100 % steuer- & SV-frei ohne Limit:</strong> Von Seminaren und Prüfungsgebühren bis zu Sprach- und IT-Kursen (§ 3 Nr. 19 EStG).",
+        "<strong>Starkes Bindungsinstrument:</strong> Entwickelt Fachkräfte gezielt im eigenen Betrieb weiter, statt sie teuer neu zu suchen.",
+        "<strong>Saubere Unterlagen:</strong> Klare Abgrenzung zu privaten Kursen und fertige Dokumentation fürs Lohnkonto.",
+      ],
+      callout:
+        "<strong>Praxis-Tipp:</strong> Bei größeren, kostenintensiven Weiterbildungen (z. B. Meister, Techniker oder berufsbegleitendes Studium) sollte vorab eine transparente Weiterbildungsvereinbarung getroffen werden – wir unterstützen Sie gern bei der strukturierten Vorbereitung.",
+      glance: [
+        ["Steuer & Abgaben", "100 % steuer- & SV-frei (§ 3 Nr. 19 EStG / R 19.7 LStR)"],
+        ["Höchstbetrag", "Keine feste gesetzliche Obergrenze"],
+        ["Umfang", "Fachkurse, Prüfungen, Sprach- & IT-Kurse, Fachliteratur"],
+        ["50-€-Sachbezug", "Bleibt komplett separat & zusätzlich nutzbar"],
+        ["Wichtige Regel", "Rechnung auf den Betrieb oder Erstattung gegen Beleg (keine Doppelabsetzung)"],
+      ],
+      glanceLink: ["musterrechnung.html", "Mehr erfahren & besprechen →"],
     },
     bav: {
       icon: I.shield,
-      teaser: "Null-Euro-Rente: gleiche Kaufkraft heute, 120 € im Monat zusätzlich in die bAV.",
-      paragraphs: [
-        "In der Musterrechnung bleiben Netto auf dem Konto (2.129,22 €) und Essenszuschuss (92,04 €) zusammen bei 2.221,26 € Kaufkraft. Das ist der Gleichstand mit dem unoptimierten Gehalt. Zusätzlich fließen 120,00 € im Monat in die betriebliche Altersvorsorge, 1.440 € im Jahr.",
-        "Der gesetzliche Rentenanspruch sinkt in diesem Beispiel um etwa 1,80 € im Jahr. Den Vertrag schließt der Vorsorgepartner. SalMax ist nicht der Versicherer und erstellt die Zusatzvereinbarung auf Knopfdruck.",
+      eyebrow: "Vorsorge & Zukunft",
+      pageTitle: "Betriebliche Altersvorsorge – Vermögensaufbau sogar ohne Netto-Verzicht.",
+      lead: "Kombinieren Sie die geförderte bAV intelligent mit Essensgutscheinen zur ‚Null-Euro-Rente‘: gleiche Kaufkraft heute, spürbar mehr Vorsorge für morgen.",
+      teaser: "Kombinieren Sie die geförderte bAV intelligent mit Essensgutscheinen zur ‚Null-Euro-Rente‘: gleiche Kaufkraft heute, spürbar mehr Vorsorge für morgen.",
+      sections: [
+        {
+          h3: "Die ‚Null-Euro-Rente‘: 120 € im Monat in die bAV bei 0 € Netto-Verzicht",
+          paragraphs: [
+            "Viele Mitarbeitende zögern bei der betrieblichen Altersvorsorge (bAV), weil sie heute nicht auf monatliches Nettogehalt verzichten möchten. Genau diese Hürde löst SalMax durch die clevere Kombination aus Entgeltumwandlung und Essenszuschuss: In unserem geprüften Musterprofil (3.500,00 € brutto, Steuerklasse 1, kirchensteuerpflichtig) bleiben das Netto auf dem Konto (2.129,22 €) und der Essenszuschuss (92,04 €) zusammen bei exakt 2.221,26 € – also absolutem Gleichstand zur heutigen Kaufkraft. Gleichzeitig fließen jeden Monat 120,00 € (+1.440,00 € im Jahr) zusätzlich in die betriebliche Altersvorsorge, während sich der gesetzliche Rentenanspruch lediglich um rund 1,80 € pro Jahr verändert.",
+          ],
+        },
+        {
+          h3: "Hohe staatliche Förderung nach § 3 Nr. 63 EStG",
+          paragraphs: [
+            "Auch unabhängig vom Essenszuschuss bleibt die bAV ein starker Vorsorgebaustein: Beiträge aus der Entgeltumwandlung sind bis zu 8 % der Beitragsbemessungsgrenze der Rentenversicherung steuerfrei und bis zu 4 % sozialversicherungsfrei. Zudem profitieren Mitarbeitende vom gesetzlichen Arbeitgeberzuschuss (in der Regel 15 % bei eingesparten Sozialversicherungsbeiträgen), den Unternehmen auf Wunsch freiwillig aufstocken können.",
+          ],
+        },
+        {
+          h3: "Centgenaue Berechnung – Ihr Vorsorgepartner bleibt an Bord",
+          paragraphs: [
+            "SalMax ist kein Versicherungsunternehmen und drängt Ihnen keinen bestimmten Tarif auf. Der eigentliche Vorsorgevertrag läuft wie gewohnt über Ihren bestehenden Versicherungsmakler oder Vorsorgepartner. Unsere Aufgabe ist das rechnerische und administrative Fundament: Wir berechnen die ‚Null-Euro-Rente‘ für jede Steuerklasse und jedes Gehalt auf den Cent genau, erstellen die fertigen Entgeltumwandlungs- und Zusatzvereinbarungen auf Knopfdruck und übergeben alle Werte sauber an Ihre Lohnbuchhaltung.",
+          ],
+        },
       ],
-      bullets: ["Kaufkraft heute unverändert", "120 € bAV im Monat in der Musterrechnung", "Austritt und Unverfallbarkeit gehören ins Gespräch"],
-      caution: "Eine andere Steuerklasse verändert die Zahl. Die 120 € gelten für dieses eine Profil, 3.500 € brutto, Steuerklasse 1, kirchensteuerpflichtig.",
+      bullets: [
+        "<strong>Null-Euro-Rente als Türöffner:</strong> Im Musterprofil +120,00 € monatlich in die Altersvorsorge bei 0,00 € Kaufkraftverlust heute.",
+        "<strong>Doppelt gefördert:</strong> Steuer- und SV-Ersparnis nach § 3 Nr. 63 EStG plus Arbeitgeberzuschuss.",
+        "<strong>Unabhängig & vollständig vorbereitet:</strong> Centgenaue Gehaltsrechner und fertige Vereinbarungen – frei kombinierbar mit Ihrem Vorsorgepartner.",
+      ],
+      callout:
+        "<strong>Transparenz-Hinweis:</strong> Die konkreten Spar- und Vorsorgebeträge hängen immer von Gehalt, Steuerklasse und Familienstand ab. Wir rechnen das Modell für jeden interessierten Mitarbeitenden individuell durch – inklusive klarer Übersicht zu Unverfallbarkeit und Mitnahme bei Arbeitgeberwechsel.",
+      glance: [
+        ["Muster-Effekt (Null-Euro-Rente)", "+120,00 € / Monat (+1.440 € / Jahr) bAV bei gleicher Kaufkraft heute"],
+        ["Steuer & Abgaben", "Steuerfrei bis 8 % BBG, SV-frei bis 4 % BBG (§ 3 Nr. 63 EStG)"],
+        ["Einsatzmodell", "Entgeltumwandlung (ideal in Kombi mit Essenszuschuss) oder AG-finanziert"],
+        ["Rolle von SalMax", "Centgenaue Berechnung, Vereinbarungen & Lohn-Übergabe (kein Versicherer)"],
+      ],
+      glanceLink: ["musterrechnung.html", "Null-Euro-Rente für unser Team berechnen →"],
     },
     bkv: {
       icon: I.shield,
