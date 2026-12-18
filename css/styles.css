@@ -910,10 +910,54 @@ img.focus-karte { object-position: center 50%; }
   box-shadow: 0 1px 0 rgba(26, 35, 48, 0.04);
 }
 .price-row .fine { margin-top: 0; margin-bottom: 0.55rem; color: var(--amber-deep); font-weight: 650; }
+.zero-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.7rem 2rem;
+  margin-top: 1.15rem;
+  padding: 0.95rem 1.25rem 0.85rem;
+  background: var(--amber);
+  border-radius: 18px;
+  color: var(--ink);
+}
+.zero-strip article {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+.zero-strip strong {
+  font-size: 1.35rem;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+  color: var(--ink);
+}
+.zero-strip span {
+  font-size: 1.12rem;
+  font-weight: 650;
+  color: var(--ink);
+}
+.zero-also {
+  flex-basis: 100%;
+  margin: 0.1rem 0 0;
+  text-align: center;
+  color: var(--ink);
+  font-weight: 650;
+  font-size: 1.05rem;
+}
+.zero-tax {
+  margin-top: 0.55rem;
+  margin-bottom: 0;
+  text-align: center;
+  font-size: 0.82rem;
+}
 
 @media (max-width: 980px) {
   .tile-grid, .role-row { grid-template-columns: 1fr 1fr; }
   .enterprise-banner { grid-template-columns: 1fr; }
+  .zero-strip { flex-direction: column; align-items: center; gap: 0.45rem; }
   .enterprise-actions { flex-direction: row; flex-wrap: wrap; }
 }
 @media (max-width: 640px) {
